@@ -1,0 +1,212 @@
+{
+    "app": {
+        "title": "Sisitemu yo Gucunga Imirimo ya Baheza",
+        "subtitle": "Baheza Environmental Services Ltd. • Kigali, Rwanda",
+        "online": "Sisitemu Irakora Neza",
+        "waste_management": "Gucunga Imyanda & Imari"
+    },
+    "auth": {
+        "login_title": "Kwinjira muri Sisitemu",
+        "login_subtitle": "Injiza imeyili n'ijambobanga byawe by'akazi kugira ngo ukoreshe sisitemu ya Baheza",
+        "work_email": "Imeyili y'Akazi",
+        "email_placeholder": "urugero: umukozi@baheza.rw",
+        "password": "Ijambobanga",
+        "forgot_password": "Wibagiwe ijambobanga?",
+        "remember_device": "Unyibuke kuri iki gikoresho",
+        "sign_in": "Injira mu Mbonerahamwe",
+        "authenticating": "Gusuzuma amakuru...",
+        "notice_title": "Itangazo ry'Ikigo:",
+        "notice_body": "Kwiyandikisha ku mugaragaro birafunze. Konti z'abakozi zishyirwaho kandi zikagenzurwa n'ubuyobozi bwemewe (Umuyobozi Mukuru & Umuyobozi Nshingwabikorwa).",
+        "forgot_title": "Gusubizaho Ijambobanga",
+        "forgot_subtitle": "Injiza imeyili yawe y'akazi kugira ngo woherezwe uburyo bwo guhindura ijambobanga",
+        "send_reset_link": "Ohereza Umurongo wo Guhindura",
+        "sending_request": "Birimo koherezwa...",
+        "return_login": "Subira ku Kwinjira",
+        "reset_title": "Shyiraho Ijambobanga Rishya",
+        "reset_subtitle": "Hitamo ijambobanga rikomeye kuri konti yawe y'akazi muri Baheza",
+        "new_password": "Ijambobanga Rishya",
+        "confirm_password": "Emeza Ijambobanga Rishya",
+        "min_chars": "Nibura inyuguti 8",
+        "repeat_password": "Subiramo ijambobanga rishya",
+        "save_password": "Bika Ijambobanga & Injira",
+        "updating_password": "Birimo kubikwa...",
+        "platform_tagline": "Urubuga rw'Ibikorwa n'Imicungire y'Imyanda",
+        "internal_system": "Kigali, Rwanda • Sisitemu y'Imbere mu Kigo"
+    },
+    "nav": {
+        "menu": "Ibice by'ingenzi",
+        "dashboard": "Imbonerahamwe",
+        "employees": "Abakozi",
+        "sectors": "Imirenge",
+        "collections": "Ikusanya",
+        "payments": "Ubwishyu",
+        "reports": "Raporo",
+        "settings": "Igenamiterere",
+        "profile": "Umwirondoro",
+        "logout": "Sohoka",
+        "sign_out": "Sohoka",
+        "invitations": "Ubutumire bw'Abakozi",
+        "collapse": "Funga uruhande",
+        "expand": "Fungura uruhande"
+    },
+    "boss": {
+        "portal_badge": "Baheza Environmental — Ibiro by'Umuyobozi Mukuru",
+        "greeting_morning": "Mwaramutse",
+        "greeting_afternoon": "Mwiriwe",
+        "greeting_evening": "Muraho",
+        "executive_desc": "Ubuyobozi bukuru. Igenzura ry'imikorere y'abakozi, ikusanya ry'imyanda mu mirenge, ubwishyu n'icungamutungo mu gihe nyacyo.",
+        "invite_staff": "+ Tumira Umukozi",
+        "kpi": {
+            "sectors": "Imirenge Ikorerwamo",
+            "sectors_sub": "Utugari {cells} · Imidugudu {villages}",
+            "employees": "Abakozi",
+            "employees_sub": "Abakora: {active} · Abahagaritswe: {inactive}",
+            "households": "Ingo",
+            "households_sub": "Izishyura: {active} · Izitatuwe: {vacant}",
+            "total_collected": "Amafaranga Yose Yakusanyijwe",
+            "total_collected_sub": "Uku kwezi: {amount} RWF"
+        },
+        "trend": {
+            "title": "Imigendekere y'Ikusanya ry'Amafaranga",
+            "subtitle": "Amafaranga yakusanyijwe buri kwezi (RWF)",
+            "months_6": "Amezi 6",
+            "months_12": "Amezi 12",
+            "no_data": "Nta makuru y'ubwishyu araboneka muri iki gihe.",
+            "payments_count": "Ubwishyu {count}"
+        },
+        "pie": {
+            "title": "Uburyo bwo Kwishyura",
+            "subtitle": "Uko amafaranga yishyuwe",
+            "total_center": "Yose hamwe",
+            "momo": "Mobile Money (MoMo)",
+            "cash": "Mu Ntoki (Cash)",
+            "transactions": "inshuro {count}"
+        },
+        "sectors_perf": {
+            "title": "Imikorere y'Imirenge",
+            "subtitle": "Ayakusanyijwe ugereranyije n'intego ya buri murenge",
+            "period_month": "Uku kwezi",
+            "period_last_month": "Ukwezi gushize",
+            "period_year": "Uyu mwaka",
+            "period_all": "Byose",
+            "col_sector": "Umurenge",
+            "col_collected": "Ayakusanyijwe",
+            "col_target": "Intego",
+            "col_achievement": "Ibyagezweho",
+            "col_status": "Imiterere",
+            "status_on_track": "Byagenze Neza",
+            "status_in_progress": "Biri mu Bikorwa",
+            "status_behind": "Hasi y'Intego",
+            "status_no_target": "Nta Ntego",
+            "no_sectors": "Nta mirenge irandikwa muri sisitemu."
+        },
+        "outstanding": {
+            "title": "Ibirarane by'Ubwishyu",
+            "subtitle": "Ubwishyu butarishyurwa uku kwezi",
+            "amount_left": "Amafaranga Asigaye",
+            "customers_left": "Abakiriya Basigaye",
+            "paid_summary": "{paid} / {total} bamaze kwishyura",
+            "view_details": "Reba Ibisobanuro",
+            "all_paid": "Abakiriya bose bishyuye uku kwezi!"
+        },
+        "collection_status": {
+            "title": "Imiterere y'Ikusanya",
+            "subtitle": "Gahunda zo gukusanya imyanda",
+            "completed": "Izarangiye",
+            "in_progress": "Iziri gukorwa",
+            "scheduled": "Iziteganyijwe",
+            "households_covered": "Ingo zakusanyirijwe",
+            "total_runs": "Gahunda zose",
+            "view_all": "Reba Ikusanya"
+        },
+        "top_receivers": {
+            "title": "Abakira Ubwishyu Bahize Abandi",
+            "subtitle": "Abakozi bakusanyije menshi kurusha abandi",
+            "payments": "Ubwishyu {count}",
+            "no_data": "Nta bakira ubwishyu baraboneka."
+        },
+        "recent_activities": {
+            "title": "Ibikorwa Biheruka",
+            "subtitle": "Ibyakozwe vuba muri sisitemu",
+            "by": "Na",
+            "no_data": "Nta bikorwa biherutse kwandikwa."
+        },
+        "notifications": {
+            "title": "Amakuru Mashya",
+            "unread": "atarasomwa",
+            "mark_all": "Soma byose",
+            "empty_title": "Nta makuru mashya ahari",
+            "empty_desc": "Ibyabaye byose wamaze kubibona."
+        }
+    },
+    "dashboard": {
+        "welcome": "Murakaza neza",
+        "total_employees": "Abakozi Bose hamwe",
+        "active_employees": "Abakozi Bakora ubu",
+        "inactive_employees": "Abakozi Bahagaritswe",
+        "pending_invitations": "Ubutumire Butaremezwa",
+        "recent_activity": "Ibiherutse Gukorwa muri Sosiyete"
+    },
+    "pages": {
+        "sectors_title": "Imirenge Ikorerwamo",
+        "sectors_subtitle": "Ibarura ry'imirenge, ingo zibarizwamo, intego y'ukwezi n'ibyakusanyijwe",
+        "collections_title": "Ikusanya ry'Imyanda",
+        "collections_subtitle": "Gahunda zo gukusanya imyanda mu midugudu n'aho imirimo igeze",
+        "payments_title": "Ubwishyu & Ibirarane",
+        "payments_subtitle": "Ubwishyu bwakiriwe n'urutonde rw'abakiriya batarishyura uku kwezi",
+        "reports_title": "Raporo z'Imari n'Ibikorwa",
+        "reports_subtitle": "Incamake y'ubwishyu, amafaranga yabikijwe muri banki n'imyenda y'abakirizi",
+        "settings_title": "Igenamiterere rya Sisitemu",
+        "settings_subtitle": "Gucunga amakuru y'ikigo, ururimi rw'ibanze n'uburenganzira bw'abakozi"
+    },
+    "months": {
+        "short": ["Mut", "Gas", "Wer", "Mat", "Gic", "Kam", "Nya", "Kan", "Nze", "Ukw", "Ugu", "Uku"],
+        "full": ["Mutarama", "Gashyantare", "Werurwe", "Mata", "Gicurasi", "Kamena", "Nyakanga", "Kanama", "Nzeli", "Ukwakira", "Ugushyingo", "Ukuboza"]
+    },
+    "profile": {
+        "title": "Umwirondoro Wanjye",
+        "subtitle": "Genzura amakuru yawe bwite, ifoto yawe, n'umutekano w'ijambobanga",
+        "personal_info": "Amakuru Bwite",
+        "full_name": "Amazina Yose",
+        "work_email": "Imeyili y'Akazi",
+        "phone_number": "Nimero ya Telefone",
+        "assigned_role": "Inshingano z'Akazi",
+        "account_status": "Imiterere ya Konti",
+        "date_joined": "Itariki Yo Kwinjiriraho",
+        "save_changes": "Bika Impinduka",
+        "security_password": "Guhindura Ijambobanga",
+        "current_password": "Ijambobanga Ry'ubu",
+        "new_password": "Ijambobanga Rishya",
+        "confirm_new_password": "Subiramo Ijambobanga Rishya",
+        "update_password": "Hindura Ijambobanga",
+        "photo_upload": "Ifoto y'Umwirondoro",
+        "upload_photo": "Shyiraho Ifoto",
+        "remove_photo": "Kura Ifoto",
+        "permissions_clearance": "Uburenganzira n'Imirimo Wemerewe",
+        "recent_activity": "Ibyo Mperuka Gukora"
+    },
+    "search": {
+        "placeholder": "Shakisha abakozi, ingo, ubwishyu... (Ctrl+K)",
+        "no_results": "Nta byabonetse bihuye n'ibyo ushakishije",
+        "searching": "Gushakisha muri Baheza...",
+        "view_all": "Fungura Amakuru"
+    },
+    "common": {
+        "active": "Gikora",
+        "deactivated": "Gihagaritswe",
+        "filter": "Shungura",
+        "reset": "Subizaho",
+        "edit": "Hindura",
+        "delete": "Siba",
+        "save": "Bika",
+        "cancel": "Reka",
+        "confirm": "Emeza",
+        "close": "Funga",
+        "language": "Ururimi",
+        "english": "English",
+        "kinyarwanda": "Ikinyarwanda",
+        "all": "Byose",
+        "verified": "Byemejwe",
+        "pending": "Bitegerejwe"
+    }
+}

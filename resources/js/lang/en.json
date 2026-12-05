@@ -1,0 +1,212 @@
+{
+    "app": {
+        "title": "Baheza Management System",
+        "subtitle": "Baheza Environmental Services Ltd. • Kigali, Rwanda",
+        "online": "System Online",
+        "waste_management": "Waste & Finance Operations"
+    },
+    "auth": {
+        "login_title": "Employee Sign In",
+        "login_subtitle": "Enter your official Baheza credentials to access your management portal",
+        "work_email": "Work Email Address",
+        "email_placeholder": "e.g. employee@baheza.rw",
+        "password": "Password",
+        "forgot_password": "Forgot password?",
+        "remember_device": "Remember this device",
+        "sign_in": "Sign In to Dashboard",
+        "authenticating": "Authenticating...",
+        "notice_title": "Company Notice:",
+        "notice_body": "Public account registration is disabled. Employee accounts are created and managed by authorized company management (Boss & General Manager).",
+        "forgot_title": "Reset Password",
+        "forgot_subtitle": "Enter your work email address to receive secure password recovery instructions",
+        "send_reset_link": "Send Password Reset Link",
+        "sending_request": "Transmitting Request...",
+        "return_login": "Return to Sign In",
+        "reset_title": "Set New Password",
+        "reset_subtitle": "Choose a compliant password for your Baheza employee account",
+        "new_password": "New Password",
+        "confirm_password": "Confirm New Password",
+        "min_chars": "Minimum 8 characters",
+        "repeat_password": "Repeat new password",
+        "save_password": "Save New Password & Sign In",
+        "updating_password": "Updating Password...",
+        "platform_tagline": "Waste Operations & Management Platform",
+        "internal_system": "Kigali, Rwanda • Official Internal System"
+    },
+    "nav": {
+        "menu": "Navigation",
+        "dashboard": "Dashboard",
+        "employees": "Employees",
+        "sectors": "Sectors",
+        "collections": "Collections",
+        "payments": "Payments",
+        "reports": "Reports",
+        "settings": "Settings",
+        "profile": "Profile",
+        "logout": "Logout",
+        "sign_out": "Logout",
+        "invitations": "Invitations",
+        "collapse": "Collapse sidebar",
+        "expand": "Expand sidebar"
+    },
+    "boss": {
+        "portal_badge": "Baheza Environmental — Boss Portal",
+        "greeting_morning": "Good morning",
+        "greeting_afternoon": "Good afternoon",
+        "greeting_evening": "Good evening",
+        "executive_desc": "Executive authority. Real-time oversight across workforce, sector collections, payments, and financial performance.",
+        "invite_staff": "+ Invite Staff",
+        "kpi": {
+            "sectors": "Active Sectors",
+            "sectors_sub": "{cells} cells · {villages} villages",
+            "employees": "Employees",
+            "employees_sub": "Active: {active} · Inactive: {inactive}",
+            "households": "Households",
+            "households_sub": "Active: {active} · Vacant: {vacant}",
+            "total_collected": "Total Amount Collected",
+            "total_collected_sub": "This month: {amount} RWF"
+        },
+        "trend": {
+            "title": "Collection Trend",
+            "subtitle": "Monthly collected amount (RWF)",
+            "months_6": "6 Months",
+            "months_12": "12 Months",
+            "no_data": "No collection payment data available yet.",
+            "payments_count": "{count} payments"
+        },
+        "pie": {
+            "title": "Payment Methods",
+            "subtitle": "Breakdown by payment channel",
+            "total_center": "Total Amount",
+            "momo": "Mobile Money (MoMo)",
+            "cash": "Cash",
+            "transactions": "{count} txns"
+        },
+        "sectors_perf": {
+            "title": "Sectors Performance",
+            "subtitle": "Collected vs monthly target across operational sectors",
+            "period_month": "This Month",
+            "period_last_month": "Last Month",
+            "period_year": "This Year",
+            "period_all": "All Time",
+            "col_sector": "Sector",
+            "col_collected": "Collected",
+            "col_target": "Target",
+            "col_achievement": "Achievement",
+            "col_status": "Status",
+            "status_on_track": "On Track",
+            "status_in_progress": "In Progress",
+            "status_behind": "Below Target",
+            "status_no_target": "No Target",
+            "no_sectors": "No sectors registered yet."
+        },
+        "outstanding": {
+            "title": "Outstanding Payments",
+            "subtitle": "Unpaid household balances this month",
+            "amount_left": "Amount Remaining",
+            "customers_left": "Customers Left",
+            "paid_summary": "{paid} / {total} customers paid",
+            "view_details": "View Details",
+            "all_paid": "All active customers have paid this month!"
+        },
+        "collection_status": {
+            "title": "Collection Status",
+            "subtitle": "Waste pickup runs progress",
+            "completed": "Completed",
+            "in_progress": "In Progress",
+            "scheduled": "Scheduled",
+            "households_covered": "Households collected",
+            "total_runs": "Total runs",
+            "view_all": "View Collections"
+        },
+        "top_receivers": {
+            "title": "Top Performance Receivers",
+            "subtitle": "Highest revenue collectors",
+            "payments": "{count} payments",
+            "no_data": "No receiver collections recorded yet."
+        },
+        "recent_activities": {
+            "title": "Recent Activities",
+            "subtitle": "Latest company audit trail",
+            "by": "By",
+            "no_data": "No recent activities recorded."
+        },
+        "notifications": {
+            "title": "Notifications",
+            "unread": "unread",
+            "mark_all": "Mark all read",
+            "empty_title": "All caught up!",
+            "empty_desc": "No notifications yet."
+        }
+    },
+    "dashboard": {
+        "welcome": "Welcome back",
+        "total_employees": "Total Employees",
+        "active_employees": "Active Accounts",
+        "inactive_employees": "Deactivated Accounts",
+        "pending_invitations": "Pending Invitations",
+        "recent_activity": "Recent Company Activity"
+    },
+    "pages": {
+        "sectors_title": "Operational Sectors",
+        "sectors_subtitle": "Registered sectors, households, monthly targets and collected revenue",
+        "collections_title": "Waste Collections",
+        "collections_subtitle": "Scheduled and completed village collection runs",
+        "payments_title": "Payments & Outstanding",
+        "payments_subtitle": "Recorded payments and customers with remaining monthly balance",
+        "reports_title": "Financial & Operations Reports",
+        "reports_subtitle": "Summary of payments, verified bank deposits and receiver debts",
+        "settings_title": "System Settings",
+        "settings_subtitle": "Company configuration, default language and role overview"
+    },
+    "months": {
+        "short": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+        "full": ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
+    },
+    "profile": {
+        "title": "My Profile",
+        "subtitle": "Manage your personal information, profile photo, and account security",
+        "personal_info": "Personal Information",
+        "full_name": "Full Name",
+        "work_email": "Work Email Address",
+        "phone_number": "Phone Number",
+        "assigned_role": "Assigned Role",
+        "account_status": "Account Status",
+        "date_joined": "Date Joined",
+        "save_changes": "Save Changes",
+        "security_password": "Change Password",
+        "current_password": "Current Password",
+        "new_password": "New Password",
+        "confirm_new_password": "Confirm New Password",
+        "update_password": "Update Password",
+        "photo_upload": "Profile Photo",
+        "upload_photo": "Upload Photo",
+        "remove_photo": "Remove Photo",
+        "permissions_clearance": "Operational Clearances",
+        "recent_activity": "My Recent Activity"
+    },
+    "search": {
+        "placeholder": "Search employees, households, payments... (Ctrl+K)",
+        "no_results": "No records found matching your search query",
+        "searching": "Searching Baheza records...",
+        "view_all": "View Record"
+    },
+    "common": {
+        "active": "Active",
+        "deactivated": "Deactivated",
+        "filter": "Filter",
+        "reset": "Reset",
+        "edit": "Edit",
+        "delete": "Delete",
+        "save": "Save",
+        "cancel": "Cancel",
+        "confirm": "Confirm",
+        "close": "Close",
+        "language": "Language",
+        "english": "English",
+        "kinyarwanda": "Ikinyarwanda",
+        "all": "All",
+        "verified": "Verified",
+        "pending": "Pending"
+    }
+}
