@@ -1,5 +1,5 @@
 import React from 'react';
-import { Link } from '@inertiajs/react';
+import { Link, router, usePage } from '@inertiajs/react';
 import AppLayout from '../../Layouts/AppLayout';
 import { useTranslation } from '../../hooks/useTranslation';
 
@@ -7,8 +7,9 @@ function formatRWF(v) {
     return new Intl.NumberFormat('en-RW').format(Math.round(v || 0));
 }
 
-export default function Reports({ financials, monthlyReport = [], recentAudit = [] }) {
+export default function Reports({ financials, monthlyReport = [], recentAudit = [], pendingDepositsList = [] }) {
     const { t, tRaw } = useTranslation();
+    const canVerifyDeposits = usePage().props.auth?.user?.permissions?.includes('deposits.verify');
     const monthsFull = tRaw('months.full', ['Mutarama', 'Gashyantare', 'Werurwe', 'Mata', 'Gicurasi', 'Kamena', 'Nyakanga', 'Kanama', 'Nzeli', 'Ukwakira', 'Ugushyingo', 'Ukuboza']);
 
     return (
@@ -83,6 +84,11 @@ export default function Reports({ financials, monthlyReport = [], recentAudit = 
                         </table>
                     </div>
                 </div>
+
+                {canVerifyDeposits && <section className="bg-white border border-[#E3E9E3] rounded-xl p-5 shadow-xs">
+                    <h2 className="text-sm font-bold mb-3">Deposits awaiting verification</h2>
+                    <div className="overflow-x-auto"><table className="min-w-full text-xs"><thead><tr className="text-left bg-[#F1F5F0]"><th className="p-3">Date</th><th className="p-3">Receiver</th><th className="p-3">Village / batch</th><th className="p-3">Amount</th><th className="p-3">Evidence</th><th className="p-3">Decision</th></tr></thead><tbody className="divide-y">{pendingDepositsList.map((d)=><tr key={d.id}><td className="p-3">{d.deposit_date}</td><td className="p-3">{d.receiver?.name}</td><td className="p-3">{d.village?.name} / #{d.collection_id}</td><td className="p-3 font-semibold">{formatRWF(d.amount)} RWF</td><td className="p-3"><a className="text-green-800 underline" href={`/deposits/${d.id}/evidence`}>View evidence</a></td><td className="p-3 flex gap-2">{['verified','rejected'].map(status=><button key={status} onClick={()=>router.post(`/deposits/${d.id}/decision`,{status},{preserveScroll:true})} className="rounded px-2 py-1 bg-green-800 text-white">{status}</button>)}</td></tr>)}{pendingDepositsList.length===0&&<tr><td colSpan="6" className="p-5 text-center text-gray-500">No deposits awaiting verification.</td></tr>}</tbody></table></div>
+                </section>}
 
                 {/* Recent Audit Logs */}
                 <div className="bg-white border border-[#E3E9E3] rounded-xl p-5 shadow-xs">

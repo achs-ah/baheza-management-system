@@ -7,6 +7,8 @@ use App\Http\Controllers\InvitationController;
 use App\Http\Controllers\LocaleController;
 use App\Http\Controllers\OperationsController;
 use App\Http\Controllers\ProfileController;
+use App\Http\Controllers\Receiver\ReceiverDashboardController;
+use App\Http\Controllers\Receiver\ReceiverModuleController;
 use App\Http\Controllers\SearchController;
 use Illuminate\Support\Facades\Route;
 use Inertia\Inertia;
@@ -31,7 +33,21 @@ Route::post('/invitations/{token}', [InvitationController::class, 'storeAccept']
 
 // Protected application routes (requires authentication, active account, and no-cache headers)
 Route::middleware(['auth', 'active', 'no-cache'])->group(function () {
-    Route::get('/dashboard', [DashboardController::class, 'index'])->name('dashboard');
+    Route::get('/dashboard', function () {
+        return auth()->user()->hasRole('Receiver')
+            ? app(ReceiverDashboardController::class)->index(request())
+            : app(DashboardController::class)->index(request());
+    })->name('dashboard');
+    Route::get('/receiver/dashboard', [ReceiverDashboardController::class, 'index'])->name('receiver.dashboard');
+    Route::post('/deposits/{deposit}/decision', [ReceiverModuleController::class, 'decideDeposit'])->name('deposits.decision');
+    Route::get('/deposits/{deposit}/evidence', [ReceiverModuleController::class, 'depositEvidence'])->name('deposits.evidence');
+    Route::prefix('receiver')->name('receiver.')->group(function () {
+        Route::get('/{page}', [ReceiverModuleController::class, 'show'])->whereIn('page', ['villages','households','record-payment','payment-history','daily-collections','deposits','unpaid-customers','extra-charges','customer-reports','reports','notifications','profile'])->name('module');
+        Route::post('/payments', [ReceiverModuleController::class, 'payment'])->name('payments.store');
+        Route::post('/deposits', [ReceiverModuleController::class, 'deposit'])->name('deposits.store');
+        Route::post('/customer-reports', [ReceiverModuleController::class, 'customerReport'])->name('customer-reports.store');
+        Route::post('/extra-charges/{charge}/payments', [ReceiverModuleController::class, 'extraChargePayment'])->name('extra-charges.pay');
+    });
     Route::get('/boss/dashboard/data', [DashboardController::class, 'bossData'])->name('boss.dashboard.data');
 
     // Boss notifications

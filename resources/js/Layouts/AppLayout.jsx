@@ -122,6 +122,23 @@ export default function AppLayout({ children, title }) {
         },
     ].filter((item) => item.authorized);
 
+    const receiverPages = [
+        ['Dashboard', '/receiver/dashboard'], ['My Villages', '/receiver/villages'], ['Households', '/receiver/households'],
+        ['Record Payment', '/receiver/record-payment'], ['Payment History', '/receiver/payment-history'],
+        ['Daily Collections', '/receiver/daily-collections'], ['Bank Deposits', '/receiver/deposits'],
+        ['Unpaid Customers', '/receiver/unpaid-customers'], ['Extra Waste Charges', '/receiver/extra-charges'],
+        ['Customer Reports', '/receiver/customer-reports'], ['Reports', '/receiver/reports'],
+        ['Notifications', '/receiver/notifications'], ['My Profile', '/receiver/profile'],
+    ];
+    if (isReceiver) navItems.splice(1, 0, ...receiverPages.slice(1).map(([name, href]) => ({
+        name, href, active: currentPath === href || currentPath.startsWith(`${href}/`), authorized: true,
+        icon: <span className="w-5 h-5 shrink-0 flex items-center justify-center font-bold">•</span>,
+    })));
+    if (isReceiver && navItems[0]?.name === t('nav.dashboard', 'Imbonerahamwe')) {
+        navItems[0].href = '/receiver/dashboard';
+        navItems[0].active = currentPath === '/receiver/dashboard' || currentPath === '/dashboard';
+    }
+
     return (
         <div className="min-h-screen bg-[#F8FAF7] text-[#1F2937] font-sans antialiased flex flex-col md:flex-row">
             <Head title={title ? `${title} — Baheza BMS` : 'Baheza Management System'} />

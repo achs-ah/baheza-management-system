@@ -286,6 +286,7 @@ class OperationsController extends Controller
             ],
             'monthlyReport' => array_values($byMonth),
             'recentAudit' => $recentAudit,
+            'pendingDepositsList' => Deposit::with(['receiver:id,name','village:id,name','collection:id,collection_date'])->where('status','pending')->latest()->take(100)->get(),
         ]);
     }
 

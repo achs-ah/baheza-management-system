@@ -90,8 +90,9 @@ class User extends Authenticatable
         return $this->hasMany(Deposit::class, 'receiver_id');
     }
 
-    public function debts()
+    public function assignedVillages()
     {
-        return $this->hasMany(ReceiverDebt::class, 'receiver_id');
+        return $this->hasManyThrough(Village::class, EmployeeAssignment::class, 'user_id', 'id', 'id', 'village_id')
+            ->where('employee_assignments.is_active', true);
     }
 }

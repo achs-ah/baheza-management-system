@@ -13,6 +13,7 @@ class Payment extends Model
     protected $fillable = [
         'household_id',
         'receiver_id',
+        'collection_id',
         'amount',
         'payment_method',
         'momo_transaction_id',

@@ -97,6 +97,7 @@ class RolesAndPermissionsSeeder extends Seeder
 
             // Audit logs
             'audit_logs.view',
+            'customer_reports.create',
         ];
 
         foreach ($officialPermissions as $permissionName) {
@@ -275,6 +276,9 @@ class RolesAndPermissionsSeeder extends Seeder
             // Deposits
             'deposits.view',
             'deposits.record',
+            'extra_charges.view',
+            'reports.view',
+            'customer_reports.create',
 
         ]);
 

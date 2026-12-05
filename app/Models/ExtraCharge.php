@@ -15,6 +15,8 @@ class ExtraCharge extends Model
         'requested_by',
         'approved_by',
         'amount',
+        'extra_bags',
+        'payment_id',
         'reason',
         'status',
         'approved_at',
@@ -39,4 +41,6 @@ class ExtraCharge extends Model
     {
         return $this->belongsTo(User::class, 'approved_by');
     }
+
+    public function payment(): BelongsTo { return $this->belongsTo(Payment::class); }
 }

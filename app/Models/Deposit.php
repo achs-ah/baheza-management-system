@@ -12,9 +12,13 @@ class Deposit extends Model
 
     protected $fillable = [
         'receiver_id',
+        'village_id',
+        'collection_id',
         'amount',
+        'deposit_date',
         'deposit_method',
         'reference_number',
+        'evidence_path',
         'status',
         'verified_by',
         'verified_at',
@@ -24,6 +28,7 @@ class Deposit extends Model
     protected $casts = [
         'amount' => 'decimal:2',
         'verified_at' => 'datetime',
+        'deposit_date' => 'date',
     ];
 
     public function receiver(): BelongsTo
@@ -35,4 +40,7 @@ class Deposit extends Model
     {
         return $this->belongsTo(User::class, 'verified_by');
     }
+
+    public function village(): BelongsTo { return $this->belongsTo(Village::class); }
+    public function collection(): BelongsTo { return $this->belongsTo(Collection::class); }
 }

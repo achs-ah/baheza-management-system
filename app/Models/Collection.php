@@ -35,4 +35,9 @@ class Collection extends Model
     {
         return $this->belongsTo(User::class, 'supervisor_id');
     }
+
+    public function payments()
+    {
+        return $this->hasMany(Payment::class);
+    }
 }
